@@ -1,0 +1,36 @@
+body{
+  background-image: url('./assets/vasco.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+button {
+  font-size: 18px;
+  background-color: #09c4b4;
+  border-radius: 10px;
+   /* animação */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgb(0, 217, 255);
+}
+App{
+   transform: translateY(-8px);
+}
+.features {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+}
+.features > * {
+  background: rgb(95, 94, 94);
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
